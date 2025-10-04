@@ -1,0 +1,7 @@
+<h4>Menu Items in Category: <b> {{$ctrl.title}}</b></h4>
+<ol>
+  <li ng-repeat="item in $ctrl.items">
+    {{ item.name }}, {{item.short_name}} , {{ item.description }}
+    
+  </li>
+</ol>
